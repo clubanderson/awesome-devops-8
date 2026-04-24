@@ -41,6 +41,7 @@ DevOps is a movement. There's [no certificate, role, set of tools or prescriptiv
 
 - [Infrastructure as Code by Emily Wod](https://crate.io/a/infrastructure-as-code-part-one/) - Why infrastructure as code is so important into today's world.
 - [DevOps Roadmap by Kamran Ahmed](https://roadmap.sh/devops) - One developer's ideas for which skills are needed in the DevOps world. This roadmap is controversial, as it may be too use-case specific, but serves as a good starting point for what tools are currently in use by companies.
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 ## Project management frameworks
 
